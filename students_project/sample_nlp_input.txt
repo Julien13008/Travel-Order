@@ -1,0 +1,20 @@
+1,je voudrais aller de Toulouse à bordeaux
+2,Comment me rendre à Port-Boulet depuis la gare de Tours ?
+3,Je veux aller voir mon ami Albert à Tours en partant de Bordeaux
+4,Il y a-t-il des trains de Nantes à Montaigu
+8,Je veux un train qui part d'Avignon jusqu'à Marseille
+9.Comment puis-je me rendre de Paris à Lyon ?
+10,Quels sont les trajets disponibles entre Marseille et Nice ?
+11,Quels sont les moyens de transport entre Toulouse et Bordeaux ?
+12,Y a-t-il des trains/bus/vols de Lille à Nantes ?
+13,Combien de temps faut-il pour aller de Strasbourg à Montpellier ?
+14,Quel est le meilleur moyen de se déplacer de Rennes à Lille ?
+15,Quels sont les horaires pour aller de Grenoble à Aix-en-Provence ?
+16,Peux-tu me trouver un itinéraire de Nantes à Dijon ?
+17,Existe-t-il des trajets directs entre Bordeaux et Paris ?
+18,Combien coûte le trajet entre Clermont-Ferrand et Toulouse ?
+1,je voudrais aller de Poulvignac à Moulinet
+19,Quel est le compromis entre qualité et prix ?
+5,Une phrase sans origine ni destination
+6,Si pas de numéro de séquence, on considère que c'est zéro
+7,is there any train going from Paris to Marseille ?
